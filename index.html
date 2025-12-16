@@ -1,0 +1,129 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Arts & Culture - الشركاء</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Naskh+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="g-logo">Google</span> الفنون والثقافة
+      </div>
+      <nav class="menu">
+        <a href="#" class="active">الرئيسية</a>
+        <a href="#">استكشف</a>
+        <a href="#">النشاطات</a>
+        <a href="#" class="icon-link">🔍</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>الشركاء والمجموعات</h1>
+      <p>استكشف القصص والمعارف من أكثر من 2000 مؤسسة ثقافية حول العالم.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    
+    <div class="section-header">
+      <h2>مجموعات مميزة</h2>
+      <a href="#" class="see-all">عرض الكل</a>
+    </div>
+
+    <div class="grid">
+      
+      <article class="partner-card" onclick="openModal('heritage')">
+        <div class="thumb-container">
+          <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?q=80&w=1200')"></div>
+          <span class="badge">مجموعة</span>
+        </div>
+        <div class="meta">
+          <h3>مؤسسة التراث</h3>
+          <p>معارض رقمية ومجموعات تاريخية تعكس عمق الحضارة.</p>
+        </div>
+      </article>
+
+      <article class="partner-card" onclick="openModal('modern')">
+        <div class="thumb-container">
+          <div class="thumb" style="background-image:url('images/photo.jpg')"></div>
+          <span class="badge">معرض</span>
+        </div>
+        <div class="meta">
+          <h3>مركز الفن الحديث</h3>
+          <p>أرشيف لوحات ومعارض تفاعلية للفن المعاصر.</p>
+        </div>
+      </article>
+
+      <article class="partner-card" onclick="openModal('world')">
+        <div class="thumb-container">
+          <div class="thumb" style="background-image:url('images/p.jpg')"></div>
+          <span class="badge">قصة</span>
+        </div>
+        <div class="meta">
+          <h3>متحف العالم</h3>
+          <p>مقتنيات عالمية وقصص تاريخية نادرة.</p>
+          
+        </div>
+      </article>
+
+      <article class="partner-card" onclick="openModal('library')">
+        <div class="thumb-container">
+          <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1200')"></div>
+          <span class="badge">مقال</span>
+        </div>
+        <div class="meta">
+          <h3>مكتبة الصور</h3>
+          <p>صور فوتوغرافية وأرشيف بصري يوثق اللحظات.</p>
+        </div>
+      </article>
+
+    </div>
+
+    <section class="info-banner">
+      <p>تتم استضافة هذا المحتوى بواسطة Google للفنون والثقافة.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="#">حول Google للفنون والثقافة</a>
+      <a href="#">إرسال تعليقات</a>
+      <a href="#">الخصوصية والبنود</a>
+    </div>
+  </footer>
+
+
+  <div id="myModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    
+    <div class="modal-header">
+      <h2 id="modalTitle">عنوان المجموعة</h2>
+      <p id="modalDesc">وصف تفصيلي سيظهر هنا...</p>
+    </div>
+
+    <p class="modal-instruction">
+ اضغط على أحد هذه الصور وسيظهر لك شرح عن هذه المجموعة
+</p>
+
+    <div class="modal-gallery" id="modalGallery">
+      </div>
+      <div id="imageDescription" class="image-description"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html> 
+
